@@ -1,0 +1,16 @@
+data/
+work/
+backup/
+private-recovery/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.ckpt
+*.dcm
+*.npy
+*.npz
+*.zip
+.env*
+.venv/
+.ipynb_checkpoints/
